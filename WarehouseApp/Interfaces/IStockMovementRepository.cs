@@ -1,12 +1,11 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
+﻿using System.Collections.Generic;
+using WarehouseApp.Models;
 
 namespace WarehouseApp.Interfaces
 {
-    internal class IStockMovementRepository
+    public interface IStockMovementRepository
     {
+        List<StockMovement> GetMovementsByProduct(int productId);
+        List<StockMovement> GetMovementsByWarehouse(int warehouseId);
     }
 }

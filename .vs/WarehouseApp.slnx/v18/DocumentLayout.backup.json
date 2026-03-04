@@ -3,79 +3,87 @@
   "WorkspaceRootPath": "D:\\\u0420\u0430\u0431\u043E\u0442\u0430 \u0441 \u0444\u043E\u0440\u043C\u0430\u043C\u0438\\\u041F\u043E\u0434\u043A\u043B\u044E\u0447\u0435\u043D\u0438\u0435 \u043A \u0411\u0414 \u0438 \u0441\u043E\u0437\u0434\u0430\u043D\u0438\u0435 \u0442\u0430\u0431\u043B\u0438\u0446 C#\\WarehouseApp\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{99581B15-958D-4B65-A347-614B9D3604F4}|WarehouseApp\\WarehouseApp.csproj|D:\\\u0420\u0430\u0431\u043E\u0442\u0430 \u0441 \u0444\u043E\u0440\u043C\u0430\u043C\u0438\\\u041F\u043E\u0434\u043A\u043B\u044E\u0447\u0435\u043D\u0438\u0435 \u043A \u0411\u0414 \u0438 \u0441\u043E\u0437\u0434\u0430\u043D\u0438\u0435 \u0442\u0430\u0431\u043B\u0438\u0446 C#\\WarehouseApp\\warehouseapp\\interfaces\\istockmovementrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99581B15-958D-4B65-A347-614B9D3604F4}|WarehouseApp\\WarehouseApp.csproj|solutionrelative:warehouseapp\\interfaces\\istockmovementrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99581B15-958D-4B65-A347-614B9D3604F4}|WarehouseApp\\WarehouseApp.csproj|D:\\\u0420\u0430\u0431\u043E\u0442\u0430 \u0441 \u0444\u043E\u0440\u043C\u0430\u043C\u0438\\\u041F\u043E\u0434\u043A\u043B\u044E\u0447\u0435\u043D\u0438\u0435 \u043A \u0411\u0414 \u0438 \u0441\u043E\u0437\u0434\u0430\u043D\u0438\u0435 \u0442\u0430\u0431\u043B\u0438\u0446 C#\\WarehouseApp\\warehouseapp\\interfaces\\iproductpricehistoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99581B15-958D-4B65-A347-614B9D3604F4}|WarehouseApp\\WarehouseApp.csproj|solutionrelative:warehouseapp\\interfaces\\iproductpricehistoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99581B15-958D-4B65-A347-614B9D3604F4}|WarehouseApp\\WarehouseApp.csproj|d:\\\u0440\u0430\u0431\u043E\u0442\u0430 \u0441 \u0444\u043E\u0440\u043C\u0430\u043C\u0438\\\u043F\u043E\u0434\u043A\u043B\u044E\u0447\u0435\u043D\u0438\u0435 \u043A \u0431\u0434 \u0438 \u0441\u043E\u0437\u0434\u0430\u043D\u0438\u0435 \u0442\u0430\u0431\u043B\u0438\u0446 c#\\warehouseapp\\warehouseapp\\interfaces\\databasemaintenancerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99581B15-958D-4B65-A347-614B9D3604F4}|WarehouseApp\\WarehouseApp.csproj|solutionrelative:warehouseapp\\interfaces\\databasemaintenancerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99581B15-958D-4B65-A347-614B9D3604F4}|WarehouseApp\\WarehouseApp.csproj|d:\\\u0440\u0430\u0431\u043E\u0442\u0430 \u0441 \u0444\u043E\u0440\u043C\u0430\u043C\u0438\\\u043F\u043E\u0434\u043A\u043B\u044E\u0447\u0435\u043D\u0438\u0435 \u043A \u0431\u0434 \u0438 \u0441\u043E\u0437\u0434\u0430\u043D\u0438\u0435 \u0442\u0430\u0431\u043B\u0438\u0446 c#\\warehouseapp\\warehouseapp\\interfaces\\idatabasemaintenancerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99581B15-958D-4B65-A347-614B9D3604F4}|WarehouseApp\\WarehouseApp.csproj|solutionrelative:warehouseapp\\interfaces\\idatabasemaintenancerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99581B15-958D-4B65-A347-614B9D3604F4}|WarehouseApp\\WarehouseApp.csproj|D:\\\u0420\u0430\u0431\u043E\u0442\u0430 \u0441 \u0444\u043E\u0440\u043C\u0430\u043C\u0438\\\u041F\u043E\u0434\u043A\u043B\u044E\u0447\u0435\u043D\u0438\u0435 \u043A \u0411\u0414 \u0438 \u0441\u043E\u0437\u0434\u0430\u043D\u0438\u0435 \u0442\u0430\u0431\u043B\u0438\u0446 C#\\WarehouseApp\\warehouseapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99581B15-958D-4B65-A347-614B9D3604F4}|WarehouseApp\\WarehouseApp.csproj|solutionrelative:warehouseapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99581B15-958D-4B65-A347-614B9D3604F4}|WarehouseApp\\WarehouseApp.csproj|D:\\\u0420\u0430\u0431\u043E\u0442\u0430 \u0441 \u0444\u043E\u0440\u043C\u0430\u043C\u0438\\\u041F\u043E\u0434\u043A\u043B\u044E\u0447\u0435\u043D\u0438\u0435 \u043A \u0411\u0414 \u0438 \u0441\u043E\u0437\u0434\u0430\u043D\u0438\u0435 \u0442\u0430\u0431\u043B\u0438\u0446 C#\\WarehouseApp\\warehouseapp\\interfaces\\warehousestockrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99581B15-958D-4B65-A347-614B9D3604F4}|WarehouseApp\\WarehouseApp.csproj|solutionrelative:warehouseapp\\interfaces\\warehousestockrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99581B15-958D-4B65-A347-614B9D3604F4}|WarehouseApp\\WarehouseApp.csproj|D:\\\u0420\u0430\u0431\u043E\u0442\u0430 \u0441 \u0444\u043E\u0440\u043C\u0430\u043C\u0438\\\u041F\u043E\u0434\u043A\u043B\u044E\u0447\u0435\u043D\u0438\u0435 \u043A \u0411\u0414 \u0438 \u0441\u043E\u0437\u0434\u0430\u043D\u0438\u0435 \u0442\u0430\u0431\u043B\u0438\u0446 C#\\WarehouseApp\\warehouseapp\\interfaces\\iwarehousestockrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99581B15-958D-4B65-A347-614B9D3604F4}|WarehouseApp\\WarehouseApp.csproj|solutionrelative:warehouseapp\\interfaces\\iwarehousestockrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99581B15-958D-4B65-A347-614B9D3604F4}|WarehouseApp\\WarehouseApp.csproj|D:\\\u0420\u0430\u0431\u043E\u0442\u0430 \u0441 \u0444\u043E\u0440\u043C\u0430\u043C\u0438\\\u041F\u043E\u0434\u043A\u043B\u044E\u0447\u0435\u043D\u0438\u0435 \u043A \u0411\u0414 \u0438 \u0441\u043E\u0437\u0434\u0430\u043D\u0438\u0435 \u0442\u0430\u0431\u043B\u0438\u0446 C#\\WarehouseApp\\warehouseapp\\interfaces\\warehouserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99581B15-958D-4B65-A347-614B9D3604F4}|WarehouseApp\\WarehouseApp.csproj|solutionrelative:warehouseapp\\interfaces\\warehouserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{99581B15-958D-4B65-A347-614B9D3604F4}|WarehouseApp\\WarehouseApp.csproj|d:\\\u0440\u0430\u0431\u043E\u0442\u0430 \u0441 \u0444\u043E\u0440\u043C\u0430\u043C\u0438\\\u043F\u043E\u0434\u043A\u043B\u044E\u0447\u0435\u043D\u0438\u0435 \u043A \u0431\u0434 \u0438 \u0441\u043E\u0437\u0434\u0430\u043D\u0438\u0435 \u0442\u0430\u0431\u043B\u0438\u0446 c#\\warehouseapp\\warehouseapp\\interfaces\\categoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{99581B15-958D-4B65-A347-614B9D3604F4}|WarehouseApp\\WarehouseApp.csproj|solutionrelative:warehouseapp\\interfaces\\categoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{99581B15-958D-4B65-A347-614B9D3604F4}|WarehouseApp\\WarehouseApp.csproj|d:\\\u0440\u0430\u0431\u043E\u0442\u0430 \u0441 \u0444\u043E\u0440\u043C\u0430\u043C\u0438\\\u043F\u043E\u0434\u043A\u043B\u044E\u0447\u0435\u043D\u0438\u0435 \u043A \u0431\u0434 \u0438 \u0441\u043E\u0437\u0434\u0430\u043D\u0438\u0435 \u0442\u0430\u0431\u043B\u0438\u0446 c#\\warehouseapp\\warehouseapp\\interfaces\\icategotyrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{99581B15-958D-4B65-A347-614B9D3604F4}|WarehouseApp\\WarehouseApp.csproj|D:\\\u0420\u0430\u0431\u043E\u0442\u0430 \u0441 \u0444\u043E\u0440\u043C\u0430\u043C\u0438\\\u041F\u043E\u0434\u043A\u043B\u044E\u0447\u0435\u043D\u0438\u0435 \u043A \u0411\u0414 \u0438 \u0441\u043E\u0437\u0434\u0430\u043D\u0438\u0435 \u0442\u0430\u0431\u043B\u0438\u0446 C#\\WarehouseApp\\warehouseapp\\interfaces\\icategotyrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{99581B15-958D-4B65-A347-614B9D3604F4}|WarehouseApp\\WarehouseApp.csproj|solutionrelative:warehouseapp\\interfaces\\icategotyrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{99581B15-958D-4B65-A347-614B9D3604F4}|WarehouseApp\\WarehouseApp.csproj|d:\\\u0440\u0430\u0431\u043E\u0442\u0430 \u0441 \u0444\u043E\u0440\u043C\u0430\u043C\u0438\\\u043F\u043E\u0434\u043A\u043B\u044E\u0447\u0435\u043D\u0438\u0435 \u043A \u0431\u0434 \u0438 \u0441\u043E\u0437\u0434\u0430\u043D\u0438\u0435 \u0442\u0430\u0431\u043B\u0438\u0446 c#\\warehouseapp\\warehouseapp\\interfaces\\iproductpricehistoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{99581B15-958D-4B65-A347-614B9D3604F4}|WarehouseApp\\WarehouseApp.csproj|solutionrelative:warehouseapp\\interfaces\\iproductpricehistoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{99581B15-958D-4B65-A347-614B9D3604F4}|WarehouseApp\\WarehouseApp.csproj|d:\\\u0440\u0430\u0431\u043E\u0442\u0430 \u0441 \u0444\u043E\u0440\u043C\u0430\u043C\u0438\\\u043F\u043E\u0434\u043A\u043B\u044E\u0447\u0435\u043D\u0438\u0435 \u043A \u0431\u0434 \u0438 \u0441\u043E\u0437\u0434\u0430\u043D\u0438\u0435 \u0442\u0430\u0431\u043B\u0438\u0446 c#\\warehouseapp\\warehouseapp\\interfaces\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{99581B15-958D-4B65-A347-614B9D3604F4}|WarehouseApp\\WarehouseApp.csproj|D:\\\u0420\u0430\u0431\u043E\u0442\u0430 \u0441 \u0444\u043E\u0440\u043C\u0430\u043C\u0438\\\u041F\u043E\u0434\u043A\u043B\u044E\u0447\u0435\u043D\u0438\u0435 \u043A \u0411\u0414 \u0438 \u0441\u043E\u0437\u0434\u0430\u043D\u0438\u0435 \u0442\u0430\u0431\u043B\u0438\u0446 C#\\WarehouseApp\\warehouseapp\\interfaces\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{99581B15-958D-4B65-A347-614B9D3604F4}|WarehouseApp\\WarehouseApp.csproj|solutionrelative:warehouseapp\\interfaces\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{99581B15-958D-4B65-A347-614B9D3604F4}|WarehouseApp\\WarehouseApp.csproj|d:\\\u0440\u0430\u0431\u043E\u0442\u0430 \u0441 \u0444\u043E\u0440\u043C\u0430\u043C\u0438\\\u043F\u043E\u0434\u043A\u043B\u044E\u0447\u0435\u043D\u0438\u0435 \u043A \u0431\u0434 \u0438 \u0441\u043E\u0437\u0434\u0430\u043D\u0438\u0435 \u0442\u0430\u0431\u043B\u0438\u0446 c#\\warehouseapp\\warehouseapp\\interfaces\\istockmovementrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{99581B15-958D-4B65-A347-614B9D3604F4}|WarehouseApp\\WarehouseApp.csproj|solutionrelative:warehouseapp\\interfaces\\istockmovementrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{99581B15-958D-4B65-A347-614B9D3604F4}|WarehouseApp\\WarehouseApp.csproj|d:\\\u0440\u0430\u0431\u043E\u0442\u0430 \u0441 \u0444\u043E\u0440\u043C\u0430\u043C\u0438\\\u043F\u043E\u0434\u043A\u043B\u044E\u0447\u0435\u043D\u0438\u0435 \u043A \u0431\u0434 \u0438 \u0441\u043E\u0437\u0434\u0430\u043D\u0438\u0435 \u0442\u0430\u0431\u043B\u0438\u0446 c#\\warehouseapp\\warehouseapp\\interfaces\\iwarehouserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{99581B15-958D-4B65-A347-614B9D3604F4}|WarehouseApp\\WarehouseApp.csproj|D:\\\u0420\u0430\u0431\u043E\u0442\u0430 \u0441 \u0444\u043E\u0440\u043C\u0430\u043C\u0438\\\u041F\u043E\u0434\u043A\u043B\u044E\u0447\u0435\u043D\u0438\u0435 \u043A \u0411\u0414 \u0438 \u0441\u043E\u0437\u0434\u0430\u043D\u0438\u0435 \u0442\u0430\u0431\u043B\u0438\u0446 C#\\WarehouseApp\\warehouseapp\\interfaces\\iwarehouserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{99581B15-958D-4B65-A347-614B9D3604F4}|WarehouseApp\\WarehouseApp.csproj|solutionrelative:warehouseapp\\interfaces\\iwarehouserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{99581B15-958D-4B65-A347-614B9D3604F4}|WarehouseApp\\WarehouseApp.csproj|d:\\\u0440\u0430\u0431\u043E\u0442\u0430 \u0441 \u0444\u043E\u0440\u043C\u0430\u043C\u0438\\\u043F\u043E\u0434\u043A\u043B\u044E\u0447\u0435\u043D\u0438\u0435 \u043A \u0431\u0434 \u0438 \u0441\u043E\u0437\u0434\u0430\u043D\u0438\u0435 \u0442\u0430\u0431\u043B\u0438\u0446 c#\\warehouseapp\\warehouseapp\\interfaces\\iwarehousestockrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{99581B15-958D-4B65-A347-614B9D3604F4}|WarehouseApp\\WarehouseApp.csproj|solutionrelative:warehouseapp\\interfaces\\iwarehousestockrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{99581B15-958D-4B65-A347-614B9D3604F4}|WarehouseApp\\WarehouseApp.csproj|d:\\\u0440\u0430\u0431\u043E\u0442\u0430 \u0441 \u0444\u043E\u0440\u043C\u0430\u043C\u0438\\\u043F\u043E\u0434\u043A\u043B\u044E\u0447\u0435\u043D\u0438\u0435 \u043A \u0431\u0434 \u0438 \u0441\u043E\u0437\u0434\u0430\u043D\u0438\u0435 \u0442\u0430\u0431\u043B\u0438\u0446 c#\\warehouseapp\\warehouseapp\\interfaces\\warehouserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{99581B15-958D-4B65-A347-614B9D3604F4}|WarehouseApp\\WarehouseApp.csproj|solutionrelative:warehouseapp\\interfaces\\warehouserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{99581B15-958D-4B65-A347-614B9D3604F4}|WarehouseApp\\WarehouseApp.csproj|d:\\\u0440\u0430\u0431\u043E\u0442\u0430 \u0441 \u0444\u043E\u0440\u043C\u0430\u043C\u0438\\\u043F\u043E\u0434\u043A\u043B\u044E\u0447\u0435\u043D\u0438\u0435 \u043A \u0431\u0434 \u0438 \u0441\u043E\u0437\u0434\u0430\u043D\u0438\u0435 \u0442\u0430\u0431\u043B\u0438\u0446 c#\\warehouseapp\\warehouseapp\\interfaces\\warehousestockrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{99581B15-958D-4B65-A347-614B9D3604F4}|WarehouseApp\\WarehouseApp.csproj|solutionrelative:warehouseapp\\interfaces\\warehousestockrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{99581B15-958D-4B65-A347-614B9D3604F4}|WarehouseApp\\WarehouseApp.csproj|d:\\\u0440\u0430\u0431\u043E\u0442\u0430 \u0441 \u0444\u043E\u0440\u043C\u0430\u043C\u0438\\\u043F\u043E\u0434\u043A\u043B\u044E\u0447\u0435\u043D\u0438\u0435 \u043A \u0431\u0434 \u0438 \u0441\u043E\u0437\u0434\u0430\u043D\u0438\u0435 \u0442\u0430\u0431\u043B\u0438\u0446 c#\\warehouseapp\\warehouseapp\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{99581B15-958D-4B65-A347-614B9D3604F4}|WarehouseApp\\WarehouseApp.csproj|D:\\\u0420\u0430\u0431\u043E\u0442\u0430 \u0441 \u0444\u043E\u0440\u043C\u0430\u043C\u0438\\\u041F\u043E\u0434\u043A\u043B\u044E\u0447\u0435\u043D\u0438\u0435 \u043A \u0411\u0414 \u0438 \u0441\u043E\u0437\u0434\u0430\u043D\u0438\u0435 \u0442\u0430\u0431\u043B\u0438\u0446 C#\\WarehouseApp\\warehouseapp\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{99581B15-958D-4B65-A347-614B9D3604F4}|WarehouseApp\\WarehouseApp.csproj|solutionrelative:warehouseapp\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{99581B15-958D-4B65-A347-614B9D3604F4}|WarehouseApp\\WarehouseApp.csproj|d:\\\u0440\u0430\u0431\u043E\u0442\u0430 \u0441 \u0444\u043E\u0440\u043C\u0430\u043C\u0438\\\u043F\u043E\u0434\u043A\u043B\u044E\u0447\u0435\u043D\u0438\u0435 \u043A \u0431\u0434 \u0438 \u0441\u043E\u0437\u0434\u0430\u043D\u0438\u0435 \u0442\u0430\u0431\u043B\u0438\u0446 c#\\warehouseapp\\warehouseapp\\models\\inventoryitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{99581B15-958D-4B65-A347-614B9D3604F4}|WarehouseApp\\WarehouseApp.csproj|D:\\\u0420\u0430\u0431\u043E\u0442\u0430 \u0441 \u0444\u043E\u0440\u043C\u0430\u043C\u0438\\\u041F\u043E\u0434\u043A\u043B\u044E\u0447\u0435\u043D\u0438\u0435 \u043A \u0411\u0414 \u0438 \u0441\u043E\u0437\u0434\u0430\u043D\u0438\u0435 \u0442\u0430\u0431\u043B\u0438\u0446 C#\\WarehouseApp\\warehouseapp\\models\\inventoryitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{99581B15-958D-4B65-A347-614B9D3604F4}|WarehouseApp\\WarehouseApp.csproj|solutionrelative:warehouseapp\\models\\inventoryitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{99581B15-958D-4B65-A347-614B9D3604F4}|WarehouseApp\\WarehouseApp.csproj|d:\\\u0440\u0430\u0431\u043E\u0442\u0430 \u0441 \u0444\u043E\u0440\u043C\u0430\u043C\u0438\\\u043F\u043E\u0434\u043A\u043B\u044E\u0447\u0435\u043D\u0438\u0435 \u043A \u0431\u0434 \u0438 \u0441\u043E\u0437\u0434\u0430\u043D\u0438\u0435 \u0442\u0430\u0431\u043B\u0438\u0446 c#\\warehouseapp\\warehouseapp\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{99581B15-958D-4B65-A347-614B9D3604F4}|WarehouseApp\\WarehouseApp.csproj|D:\\\u0420\u0430\u0431\u043E\u0442\u0430 \u0441 \u0444\u043E\u0440\u043C\u0430\u043C\u0438\\\u041F\u043E\u0434\u043A\u043B\u044E\u0447\u0435\u043D\u0438\u0435 \u043A \u0411\u0414 \u0438 \u0441\u043E\u0437\u0434\u0430\u043D\u0438\u0435 \u0442\u0430\u0431\u043B\u0438\u0446 C#\\WarehouseApp\\warehouseapp\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{99581B15-958D-4B65-A347-614B9D3604F4}|WarehouseApp\\WarehouseApp.csproj|solutionrelative:warehouseapp\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{99581B15-958D-4B65-A347-614B9D3604F4}|WarehouseApp\\WarehouseApp.csproj|d:\\\u0440\u0430\u0431\u043E\u0442\u0430 \u0441 \u0444\u043E\u0440\u043C\u0430\u043C\u0438\\\u043F\u043E\u0434\u043A\u043B\u044E\u0447\u0435\u043D\u0438\u0435 \u043A \u0431\u0434 \u0438 \u0441\u043E\u0437\u0434\u0430\u043D\u0438\u0435 \u0442\u0430\u0431\u043B\u0438\u0446 c#\\warehouseapp\\warehouseapp\\models\\productpricehistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{99581B15-958D-4B65-A347-614B9D3604F4}|WarehouseApp\\WarehouseApp.csproj|D:\\\u0420\u0430\u0431\u043E\u0442\u0430 \u0441 \u0444\u043E\u0440\u043C\u0430\u043C\u0438\\\u041F\u043E\u0434\u043A\u043B\u044E\u0447\u0435\u043D\u0438\u0435 \u043A \u0411\u0414 \u0438 \u0441\u043E\u0437\u0434\u0430\u043D\u0438\u0435 \u0442\u0430\u0431\u043B\u0438\u0446 C#\\WarehouseApp\\warehouseapp\\models\\productpricehistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{99581B15-958D-4B65-A347-614B9D3604F4}|WarehouseApp\\WarehouseApp.csproj|solutionrelative:warehouseapp\\models\\productpricehistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{99581B15-958D-4B65-A347-614B9D3604F4}|WarehouseApp\\WarehouseApp.csproj|d:\\\u0440\u0430\u0431\u043E\u0442\u0430 \u0441 \u0444\u043E\u0440\u043C\u0430\u043C\u0438\\\u043F\u043E\u0434\u043A\u043B\u044E\u0447\u0435\u043D\u0438\u0435 \u043A \u0431\u0434 \u0438 \u0441\u043E\u0437\u0434\u0430\u043D\u0438\u0435 \u0442\u0430\u0431\u043B\u0438\u0446 c#\\warehouseapp\\warehouseapp\\models\\stockmovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{99581B15-958D-4B65-A347-614B9D3604F4}|WarehouseApp\\WarehouseApp.csproj|D:\\\u0420\u0430\u0431\u043E\u0442\u0430 \u0441 \u0444\u043E\u0440\u043C\u0430\u043C\u0438\\\u041F\u043E\u0434\u043A\u043B\u044E\u0447\u0435\u043D\u0438\u0435 \u043A \u0411\u0414 \u0438 \u0441\u043E\u0437\u0434\u0430\u043D\u0438\u0435 \u0442\u0430\u0431\u043B\u0438\u0446 C#\\WarehouseApp\\warehouseapp\\models\\stockmovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{99581B15-958D-4B65-A347-614B9D3604F4}|WarehouseApp\\WarehouseApp.csproj|solutionrelative:warehouseapp\\models\\stockmovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{99581B15-958D-4B65-A347-614B9D3604F4}|WarehouseApp\\WarehouseApp.csproj|d:\\\u0440\u0430\u0431\u043E\u0442\u0430 \u0441 \u0444\u043E\u0440\u043C\u0430\u043C\u0438\\\u043F\u043E\u0434\u043A\u043B\u044E\u0447\u0435\u043D\u0438\u0435 \u043A \u0431\u0434 \u0438 \u0441\u043E\u0437\u0434\u0430\u043D\u0438\u0435 \u0442\u0430\u0431\u043B\u0438\u0446 c#\\warehouseapp\\warehouseapp\\models\\warehouse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{99581B15-958D-4B65-A347-614B9D3604F4}|WarehouseApp\\WarehouseApp.csproj|D:\\\u0420\u0430\u0431\u043E\u0442\u0430 \u0441 \u0444\u043E\u0440\u043C\u0430\u043C\u0438\\\u041F\u043E\u0434\u043A\u043B\u044E\u0447\u0435\u043D\u0438\u0435 \u043A \u0411\u0414 \u0438 \u0441\u043E\u0437\u0434\u0430\u043D\u0438\u0435 \u0442\u0430\u0431\u043B\u0438\u0446 C#\\WarehouseApp\\warehouseapp\\models\\warehouse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{99581B15-958D-4B65-A347-614B9D3604F4}|WarehouseApp\\WarehouseApp.csproj|solutionrelative:warehouseapp\\models\\warehouse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{99581B15-958D-4B65-A347-614B9D3604F4}|WarehouseApp\\WarehouseApp.csproj|d:\\\u0440\u0430\u0431\u043E\u0442\u0430 \u0441 \u0444\u043E\u0440\u043C\u0430\u043C\u0438\\\u043F\u043E\u0434\u043A\u043B\u044E\u0447\u0435\u043D\u0438\u0435 \u043A \u0431\u0434 \u0438 \u0441\u043E\u0437\u0434\u0430\u043D\u0438\u0435 \u0442\u0430\u0431\u043B\u0438\u0446 c#\\warehouseapp\\warehouseapp\\models\\warehousestock.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{99581B15-958D-4B65-A347-614B9D3604F4}|WarehouseApp\\WarehouseApp.csproj|D:\\\u0420\u0430\u0431\u043E\u0442\u0430 \u0441 \u0444\u043E\u0440\u043C\u0430\u043C\u0438\\\u041F\u043E\u0434\u043A\u043B\u044E\u0447\u0435\u043D\u0438\u0435 \u043A \u0411\u0414 \u0438 \u0441\u043E\u0437\u0434\u0430\u043D\u0438\u0435 \u0442\u0430\u0431\u043B\u0438\u0446 C#\\WarehouseApp\\warehouseapp\\models\\warehousestock.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{99581B15-958D-4B65-A347-614B9D3604F4}|WarehouseApp\\WarehouseApp.csproj|solutionrelative:warehouseapp\\models\\warehousestock.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{99581B15-958D-4B65-A347-614B9D3604F4}|WarehouseApp\\WarehouseApp.csproj|d:\\\u0440\u0430\u0431\u043E\u0442\u0430 \u0441 \u0444\u043E\u0440\u043C\u0430\u043C\u0438\\\u043F\u043E\u0434\u043A\u043B\u044E\u0447\u0435\u043D\u0438\u0435 \u043A \u0431\u0434 \u0438 \u0441\u043E\u0437\u0434\u0430\u043D\u0438\u0435 \u0442\u0430\u0431\u043B\u0438\u0446 c#\\warehouseapp\\warehouseapp\\databasehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{99581B15-958D-4B65-A347-614B9D3604F4}|WarehouseApp\\WarehouseApp.csproj|D:\\\u0420\u0430\u0431\u043E\u0442\u0430 \u0441 \u0444\u043E\u0440\u043C\u0430\u043C\u0438\\\u041F\u043E\u0434\u043A\u043B\u044E\u0447\u0435\u043D\u0438\u0435 \u043A \u0411\u0414 \u0438 \u0441\u043E\u0437\u0434\u0430\u043D\u0438\u0435 \u0442\u0430\u0431\u043B\u0438\u0446 C#\\WarehouseApp\\warehouseapp\\databasehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{99581B15-958D-4B65-A347-614B9D3604F4}|WarehouseApp\\WarehouseApp.csproj|solutionrelative:warehouseapp\\databasehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{99581B15-958D-4B65-A347-614B9D3604F4}|WarehouseApp\\WarehouseApp.csproj|d:\\\u0440\u0430\u0431\u043E\u0442\u0430 \u0441 \u0444\u043E\u0440\u043C\u0430\u043C\u0438\\\u043F\u043E\u0434\u043A\u043B\u044E\u0447\u0435\u043D\u0438\u0435 \u043A \u0431\u0434 \u0438 \u0441\u043E\u0437\u0434\u0430\u043D\u0438\u0435 \u0442\u0430\u0431\u043B\u0438\u0446 c#\\warehouseapp\\warehouseapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{99581B15-958D-4B65-A347-614B9D3604F4}|WarehouseApp\\WarehouseApp.csproj|solutionrelative:warehouseapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{99581B15-958D-4B65-A347-614B9D3604F4}|WarehouseApp\\WarehouseApp.csproj|d:\\\u0440\u0430\u0431\u043E\u0442\u0430 \u0441 \u0444\u043E\u0440\u043C\u0430\u043C\u0438\\\u043F\u043E\u0434\u043A\u043B\u044E\u0447\u0435\u043D\u0438\u0435 \u043A \u0431\u0434 \u0438 \u0441\u043E\u0437\u0434\u0430\u043D\u0438\u0435 \u0442\u0430\u0431\u043B\u0438\u0446 c#\\warehouseapp\\warehouseapp\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{99581B15-958D-4B65-A347-614B9D3604F4}|WarehouseApp\\WarehouseApp.csproj|D:\\\u0420\u0430\u0431\u043E\u0442\u0430 \u0441 \u0444\u043E\u0440\u043C\u0430\u043C\u0438\\\u041F\u043E\u0434\u043A\u043B\u044E\u0447\u0435\u043D\u0438\u0435 \u043A \u0411\u0414 \u0438 \u0441\u043E\u0437\u0434\u0430\u043D\u0438\u0435 \u0442\u0430\u0431\u043B\u0438\u0446 C#\\WarehouseApp\\warehouseapp\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{99581B15-958D-4B65-A347-614B9D3604F4}|WarehouseApp\\WarehouseApp.csproj|solutionrelative:warehouseapp\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -86,8 +94,86 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 6,
+          "SelectedChildIndex": 2,
           "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DatabaseMaintenanceRepository.cs",
+              "DocumentMoniker": "D:\\\u0420\u0430\u0431\u043E\u0442\u0430 \u0441 \u0444\u043E\u0440\u043C\u0430\u043C\u0438\\\u041F\u043E\u0434\u043A\u043B\u044E\u0447\u0435\u043D\u0438\u0435 \u043A \u0411\u0414 \u0438 \u0441\u043E\u0437\u0434\u0430\u043D\u0438\u0435 \u0442\u0430\u0431\u043B\u0438\u0446 C#\\WarehouseApp\\WarehouseApp\\Interfaces\\DatabaseMaintenanceRepository.cs",
+              "RelativeDocumentMoniker": "WarehouseApp\\Interfaces\\DatabaseMaintenanceRepository.cs",
+              "ToolTip": "D:\\\u0420\u0430\u0431\u043E\u0442\u0430 \u0441 \u0444\u043E\u0440\u043C\u0430\u043C\u0438\\\u041F\u043E\u0434\u043A\u043B\u044E\u0447\u0435\u043D\u0438\u0435 \u043A \u0411\u0414 \u0438 \u0441\u043E\u0437\u0434\u0430\u043D\u0438\u0435 \u0442\u0430\u0431\u043B\u0438\u0446 C#\\WarehouseApp\\WarehouseApp\\Interfaces\\DatabaseMaintenanceRepository.cs*",
+              "RelativeToolTip": "WarehouseApp\\Interfaces\\DatabaseMaintenanceRepository.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T18:30:59.801Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IProductPriceHistoryRepository.cs",
+              "DocumentMoniker": "D:\\\u0420\u0430\u0431\u043E\u0442\u0430 \u0441 \u0444\u043E\u0440\u043C\u0430\u043C\u0438\\\u041F\u043E\u0434\u043A\u043B\u044E\u0447\u0435\u043D\u0438\u0435 \u043A \u0411\u0414 \u0438 \u0441\u043E\u0437\u0434\u0430\u043D\u0438\u0435 \u0442\u0430\u0431\u043B\u0438\u0446 C#\\WarehouseApp\\WarehouseApp\\Interfaces\\IProductPriceHistoryRepository.cs",
+              "RelativeDocumentMoniker": "WarehouseApp\\Interfaces\\IProductPriceHistoryRepository.cs",
+              "ToolTip": "D:\\\u0420\u0430\u0431\u043E\u0442\u0430 \u0441 \u0444\u043E\u0440\u043C\u0430\u043C\u0438\\\u041F\u043E\u0434\u043A\u043B\u044E\u0447\u0435\u043D\u0438\u0435 \u043A \u0411\u0414 \u0438 \u0441\u043E\u0437\u0434\u0430\u043D\u0438\u0435 \u0442\u0430\u0431\u043B\u0438\u0446 C#\\WarehouseApp\\WarehouseApp\\Interfaces\\IProductPriceHistoryRepository.cs*",
+              "RelativeToolTip": "WarehouseApp\\Interfaces\\IProductPriceHistoryRepository.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T14:56:27.027Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "IStockMovementRepository.cs",
+              "DocumentMoniker": "D:\\\u0420\u0430\u0431\u043E\u0442\u0430 \u0441 \u0444\u043E\u0440\u043C\u0430\u043C\u0438\\\u041F\u043E\u0434\u043A\u043B\u044E\u0447\u0435\u043D\u0438\u0435 \u043A \u0411\u0414 \u0438 \u0441\u043E\u0437\u0434\u0430\u043D\u0438\u0435 \u0442\u0430\u0431\u043B\u0438\u0446 C#\\WarehouseApp\\WarehouseApp\\Interfaces\\IStockMovementRepository.cs",
+              "RelativeDocumentMoniker": "WarehouseApp\\Interfaces\\IStockMovementRepository.cs",
+              "ToolTip": "D:\\\u0420\u0430\u0431\u043E\u0442\u0430 \u0441 \u0444\u043E\u0440\u043C\u0430\u043C\u0438\\\u041F\u043E\u0434\u043A\u043B\u044E\u0447\u0435\u043D\u0438\u0435 \u043A \u0411\u0414 \u0438 \u0441\u043E\u0437\u0434\u0430\u043D\u0438\u0435 \u0442\u0430\u0431\u043B\u0438\u0446 C#\\WarehouseApp\\WarehouseApp\\Interfaces\\IStockMovementRepository.cs*",
+              "RelativeToolTip": "WarehouseApp\\Interfaces\\IStockMovementRepository.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T14:56:09.979Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IDatabaseMaintenanceRepository.cs",
+              "DocumentMoniker": "D:\\\u0420\u0430\u0431\u043E\u0442\u0430 \u0441 \u0444\u043E\u0440\u043C\u0430\u043C\u0438\\\u041F\u043E\u0434\u043A\u043B\u044E\u0447\u0435\u043D\u0438\u0435 \u043A \u0411\u0414 \u0438 \u0441\u043E\u0437\u0434\u0430\u043D\u0438\u0435 \u0442\u0430\u0431\u043B\u0438\u0446 C#\\WarehouseApp\\WarehouseApp\\Interfaces\\IDatabaseMaintenanceRepository.cs",
+              "RelativeDocumentMoniker": "WarehouseApp\\Interfaces\\IDatabaseMaintenanceRepository.cs",
+              "ToolTip": "D:\\\u0420\u0430\u0431\u043E\u0442\u0430 \u0441 \u0444\u043E\u0440\u043C\u0430\u043C\u0438\\\u041F\u043E\u0434\u043A\u043B\u044E\u0447\u0435\u043D\u0438\u0435 \u043A \u0411\u0414 \u0438 \u0441\u043E\u0437\u0434\u0430\u043D\u0438\u0435 \u0442\u0430\u0431\u043B\u0438\u0446 C#\\WarehouseApp\\WarehouseApp\\Interfaces\\IDatabaseMaintenanceRepository.cs*",
+              "RelativeToolTip": "WarehouseApp\\Interfaces\\IDatabaseMaintenanceRepository.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T18:29:58.943Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\\u0420\u0430\u0431\u043E\u0442\u0430 \u0441 \u0444\u043E\u0440\u043C\u0430\u043C\u0438\\\u041F\u043E\u0434\u043A\u043B\u044E\u0447\u0435\u043D\u0438\u0435 \u043A \u0411\u0414 \u0438 \u0441\u043E\u0437\u0434\u0430\u043D\u0438\u0435 \u0442\u0430\u0431\u043B\u0438\u0446 C#\\WarehouseApp\\WarehouseApp\\Program.cs",
+              "RelativeDocumentMoniker": "WarehouseApp\\Program.cs",
+              "ToolTip": "D:\\\u0420\u0430\u0431\u043E\u0442\u0430 \u0441 \u0444\u043E\u0440\u043C\u0430\u043C\u0438\\\u041F\u043E\u0434\u043A\u043B\u044E\u0447\u0435\u043D\u0438\u0435 \u043A \u0411\u0414 \u0438 \u0441\u043E\u0437\u0434\u0430\u043D\u0438\u0435 \u0442\u0430\u0431\u043B\u0438\u0446 C#\\WarehouseApp\\WarehouseApp\\Program.cs*",
+              "RelativeToolTip": "WarehouseApp\\Program.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T14:28:35.968Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "WarehouseStockRepository.cs",
+              "DocumentMoniker": "D:\\\u0420\u0430\u0431\u043E\u0442\u0430 \u0441 \u0444\u043E\u0440\u043C\u0430\u043C\u0438\\\u041F\u043E\u0434\u043A\u043B\u044E\u0447\u0435\u043D\u0438\u0435 \u043A \u0411\u0414 \u0438 \u0441\u043E\u0437\u0434\u0430\u043D\u0438\u0435 \u0442\u0430\u0431\u043B\u0438\u0446 C#\\WarehouseApp\\WarehouseApp\\Interfaces\\WarehouseStockRepository.cs",
+              "RelativeDocumentMoniker": "WarehouseApp\\Interfaces\\WarehouseStockRepository.cs",
+              "ToolTip": "D:\\\u0420\u0430\u0431\u043E\u0442\u0430 \u0441 \u0444\u043E\u0440\u043C\u0430\u043C\u0438\\\u041F\u043E\u0434\u043A\u043B\u044E\u0447\u0435\u043D\u0438\u0435 \u043A \u0411\u0414 \u0438 \u0441\u043E\u0437\u0434\u0430\u043D\u0438\u0435 \u0442\u0430\u0431\u043B\u0438\u0446 C#\\WarehouseApp\\WarehouseApp\\Interfaces\\WarehouseStockRepository.cs",
+              "RelativeToolTip": "WarehouseApp\\Interfaces\\WarehouseStockRepository.cs",
+              "ViewState": "AgIAAMsAAAAAAAAAAAAIwLgAAABWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T16:54:34.908Z",
+              "EditorCaption": ""
+            },
             {
               "$type": "Document",
               "DocumentIndex": 6,
@@ -103,91 +189,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "IWarehouseRepository.cs",
-              "DocumentMoniker": "D:\\\u0420\u0430\u0431\u043E\u0442\u0430 \u0441 \u0444\u043E\u0440\u043C\u0430\u043C\u0438\\\u041F\u043E\u0434\u043A\u043B\u044E\u0447\u0435\u043D\u0438\u0435 \u043A \u0411\u0414 \u0438 \u0441\u043E\u0437\u0434\u0430\u043D\u0438\u0435 \u0442\u0430\u0431\u043B\u0438\u0446 C#\\WarehouseApp\\WarehouseApp\\Interfaces\\IWarehouseRepository.cs",
-              "RelativeDocumentMoniker": "WarehouseApp\\Interfaces\\IWarehouseRepository.cs",
-              "ToolTip": "D:\\\u0420\u0430\u0431\u043E\u0442\u0430 \u0441 \u0444\u043E\u0440\u043C\u0430\u043C\u0438\\\u041F\u043E\u0434\u043A\u043B\u044E\u0447\u0435\u043D\u0438\u0435 \u043A \u0411\u0414 \u0438 \u0441\u043E\u0437\u0434\u0430\u043D\u0438\u0435 \u0442\u0430\u0431\u043B\u0438\u0446 C#\\WarehouseApp\\WarehouseApp\\Interfaces\\IWarehouseRepository.cs",
-              "RelativeToolTip": "WarehouseApp\\Interfaces\\IWarehouseRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-01T14:55:38.287Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "IStockMovementRepository.cs",
-              "DocumentMoniker": "D:\\\u0420\u0430\u0431\u043E\u0442\u0430 \u0441 \u0444\u043E\u0440\u043C\u0430\u043C\u0438\\\u041F\u043E\u0434\u043A\u043B\u044E\u0447\u0435\u043D\u0438\u0435 \u043A \u0411\u0414 \u0438 \u0441\u043E\u0437\u0434\u0430\u043D\u0438\u0435 \u0442\u0430\u0431\u043B\u0438\u0446 C#\\WarehouseApp\\WarehouseApp\\Interfaces\\IStockMovementRepository.cs",
-              "RelativeDocumentMoniker": "WarehouseApp\\Interfaces\\IStockMovementRepository.cs",
-              "ToolTip": "D:\\\u0420\u0430\u0431\u043E\u0442\u0430 \u0441 \u0444\u043E\u0440\u043C\u0430\u043C\u0438\\\u041F\u043E\u0434\u043A\u043B\u044E\u0447\u0435\u043D\u0438\u0435 \u043A \u0411\u0414 \u0438 \u0441\u043E\u0437\u0434\u0430\u043D\u0438\u0435 \u0442\u0430\u0431\u043B\u0438\u0446 C#\\WarehouseApp\\WarehouseApp\\Interfaces\\IStockMovementRepository.cs",
-              "RelativeToolTip": "WarehouseApp\\Interfaces\\IStockMovementRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-01T14:56:09.979Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "IProductRepository.cs",
-              "DocumentMoniker": "D:\\\u0420\u0430\u0431\u043E\u0442\u0430 \u0441 \u0444\u043E\u0440\u043C\u0430\u043C\u0438\\\u041F\u043E\u0434\u043A\u043B\u044E\u0447\u0435\u043D\u0438\u0435 \u043A \u0411\u0414 \u0438 \u0441\u043E\u0437\u0434\u0430\u043D\u0438\u0435 \u0442\u0430\u0431\u043B\u0438\u0446 C#\\WarehouseApp\\WarehouseApp\\Interfaces\\IProductRepository.cs",
-              "RelativeDocumentMoniker": "WarehouseApp\\Interfaces\\IProductRepository.cs",
-              "ToolTip": "D:\\\u0420\u0430\u0431\u043E\u0442\u0430 \u0441 \u0444\u043E\u0440\u043C\u0430\u043C\u0438\\\u041F\u043E\u0434\u043A\u043B\u044E\u0447\u0435\u043D\u0438\u0435 \u043A \u0411\u0414 \u0438 \u0441\u043E\u0437\u0434\u0430\u043D\u0438\u0435 \u0442\u0430\u0431\u043B\u0438\u0446 C#\\WarehouseApp\\WarehouseApp\\Interfaces\\IProductRepository.cs",
-              "RelativeToolTip": "WarehouseApp\\Interfaces\\IProductRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-01T14:55:23.839Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "IProductPriceHistoryRepository.cs",
-              "DocumentMoniker": "D:\\\u0420\u0430\u0431\u043E\u0442\u0430 \u0441 \u0444\u043E\u0440\u043C\u0430\u043C\u0438\\\u041F\u043E\u0434\u043A\u043B\u044E\u0447\u0435\u043D\u0438\u0435 \u043A \u0411\u0414 \u0438 \u0441\u043E\u0437\u0434\u0430\u043D\u0438\u0435 \u0442\u0430\u0431\u043B\u0438\u0446 C#\\WarehouseApp\\WarehouseApp\\Interfaces\\IProductPriceHistoryRepository.cs",
-              "RelativeDocumentMoniker": "WarehouseApp\\Interfaces\\IProductPriceHistoryRepository.cs",
-              "ToolTip": "D:\\\u0420\u0430\u0431\u043E\u0442\u0430 \u0441 \u0444\u043E\u0440\u043C\u0430\u043C\u0438\\\u041F\u043E\u0434\u043A\u043B\u044E\u0447\u0435\u043D\u0438\u0435 \u043A \u0411\u0414 \u0438 \u0441\u043E\u0437\u0434\u0430\u043D\u0438\u0435 \u0442\u0430\u0431\u043B\u0438\u0446 C#\\WarehouseApp\\WarehouseApp\\Interfaces\\IProductPriceHistoryRepository.cs",
-              "RelativeToolTip": "WarehouseApp\\Interfaces\\IProductPriceHistoryRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAhAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-01T14:56:27.027Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "ICategotyRepository.cs",
-              "DocumentMoniker": "D:\\\u0420\u0430\u0431\u043E\u0442\u0430 \u0441 \u0444\u043E\u0440\u043C\u0430\u043C\u0438\\\u041F\u043E\u0434\u043A\u043B\u044E\u0447\u0435\u043D\u0438\u0435 \u043A \u0411\u0414 \u0438 \u0441\u043E\u0437\u0434\u0430\u043D\u0438\u0435 \u0442\u0430\u0431\u043B\u0438\u0446 C#\\WarehouseApp\\WarehouseApp\\Interfaces\\ICategotyRepository.cs",
-              "RelativeDocumentMoniker": "WarehouseApp\\Interfaces\\ICategotyRepository.cs",
-              "ToolTip": "D:\\\u0420\u0430\u0431\u043E\u0442\u0430 \u0441 \u0444\u043E\u0440\u043C\u0430\u043C\u0438\\\u041F\u043E\u0434\u043A\u043B\u044E\u0447\u0435\u043D\u0438\u0435 \u043A \u0411\u0414 \u0438 \u0441\u043E\u0437\u0434\u0430\u043D\u0438\u0435 \u0442\u0430\u0431\u043B\u0438\u0446 C#\\WarehouseApp\\WarehouseApp\\Interfaces\\ICategotyRepository.cs",
-              "RelativeToolTip": "WarehouseApp\\Interfaces\\ICategotyRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-01T14:51:36.387Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "CategoryRepository.cs",
-              "DocumentMoniker": "D:\\\u0420\u0430\u0431\u043E\u0442\u0430 \u0441 \u0444\u043E\u0440\u043C\u0430\u043C\u0438\\\u041F\u043E\u0434\u043A\u043B\u044E\u0447\u0435\u043D\u0438\u0435 \u043A \u0411\u0414 \u0438 \u0441\u043E\u0437\u0434\u0430\u043D\u0438\u0435 \u0442\u0430\u0431\u043B\u0438\u0446 C#\\WarehouseApp\\WarehouseApp\\Interfaces\\CategoryRepository.cs",
-              "RelativeDocumentMoniker": "WarehouseApp\\Interfaces\\CategoryRepository.cs",
-              "ToolTip": "D:\\\u0420\u0430\u0431\u043E\u0442\u0430 \u0441 \u0444\u043E\u0440\u043C\u0430\u043C\u0438\\\u041F\u043E\u0434\u043A\u043B\u044E\u0447\u0435\u043D\u0438\u0435 \u043A \u0411\u0414 \u0438 \u0441\u043E\u0437\u0434\u0430\u043D\u0438\u0435 \u0442\u0430\u0431\u043B\u0438\u0446 C#\\WarehouseApp\\WarehouseApp\\Interfaces\\CategoryRepository.cs*",
-              "RelativeToolTip": "WarehouseApp\\Interfaces\\CategoryRepository.cs*",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAAHMAAAA+AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-01T15:21:44.188Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 7,
               "Title": "WarehouseRepository.cs",
               "DocumentMoniker": "D:\\\u0420\u0430\u0431\u043E\u0442\u0430 \u0441 \u0444\u043E\u0440\u043C\u0430\u043C\u0438\\\u041F\u043E\u0434\u043A\u043B\u044E\u0447\u0435\u043D\u0438\u0435 \u043A \u0411\u0414 \u0438 \u0441\u043E\u0437\u0434\u0430\u043D\u0438\u0435 \u0442\u0430\u0431\u043B\u0438\u0446 C#\\WarehouseApp\\WarehouseApp\\Interfaces\\WarehouseRepository.cs",
               "RelativeDocumentMoniker": "WarehouseApp\\Interfaces\\WarehouseRepository.cs",
-              "ToolTip": "D:\\\u0420\u0430\u0431\u043E\u0442\u0430 \u0441 \u0444\u043E\u0440\u043C\u0430\u043C\u0438\\\u041F\u043E\u0434\u043A\u043B\u044E\u0447\u0435\u043D\u0438\u0435 \u043A \u0411\u0414 \u0438 \u0441\u043E\u0437\u0434\u0430\u043D\u0438\u0435 \u0442\u0430\u0431\u043B\u0438\u0446 C#\\WarehouseApp\\WarehouseApp\\Interfaces\\WarehouseRepository.cs*",
-              "RelativeToolTip": "WarehouseApp\\Interfaces\\WarehouseRepository.cs*",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "ToolTip": "D:\\\u0420\u0430\u0431\u043E\u0442\u0430 \u0441 \u0444\u043E\u0440\u043C\u0430\u043C\u0438\\\u041F\u043E\u0434\u043A\u043B\u044E\u0447\u0435\u043D\u0438\u0435 \u043A \u0411\u0414 \u0438 \u0441\u043E\u0437\u0434\u0430\u043D\u0438\u0435 \u0442\u0430\u0431\u043B\u0438\u0446 C#\\WarehouseApp\\WarehouseApp\\Interfaces\\WarehouseRepository.cs",
+              "RelativeToolTip": "WarehouseApp\\Interfaces\\WarehouseRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAABLAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-03T16:52:12.81Z",
               "EditorCaption": ""
@@ -195,19 +203,55 @@
             {
               "$type": "Document",
               "DocumentIndex": 8,
-              "Title": "WarehouseStockRepository.cs",
-              "DocumentMoniker": "D:\\\u0420\u0430\u0431\u043E\u0442\u0430 \u0441 \u0444\u043E\u0440\u043C\u0430\u043C\u0438\\\u041F\u043E\u0434\u043A\u043B\u044E\u0447\u0435\u043D\u0438\u0435 \u043A \u0411\u0414 \u0438 \u0441\u043E\u0437\u0434\u0430\u043D\u0438\u0435 \u0442\u0430\u0431\u043B\u0438\u0446 C#\\WarehouseApp\\WarehouseApp\\Interfaces\\WarehouseStockRepository.cs",
-              "RelativeDocumentMoniker": "WarehouseApp\\Interfaces\\WarehouseStockRepository.cs",
-              "ToolTip": "D:\\\u0420\u0430\u0431\u043E\u0442\u0430 \u0441 \u0444\u043E\u0440\u043C\u0430\u043C\u0438\\\u041F\u043E\u0434\u043A\u043B\u044E\u0447\u0435\u043D\u0438\u0435 \u043A \u0411\u0414 \u0438 \u0441\u043E\u0437\u0434\u0430\u043D\u0438\u0435 \u0442\u0430\u0431\u043B\u0438\u0446 C#\\WarehouseApp\\WarehouseApp\\Interfaces\\WarehouseStockRepository.cs*",
-              "RelativeToolTip": "WarehouseApp\\Interfaces\\WarehouseStockRepository.cs*",
-              "ViewState": "AgIAAMsAAAAAAAAAAAAIwLgAAABWAAAAAAAAAA==",
+              "Title": "CategoryRepository.cs",
+              "DocumentMoniker": "D:\\\u0420\u0430\u0431\u043E\u0442\u0430 \u0441 \u0444\u043E\u0440\u043C\u0430\u043C\u0438\\\u041F\u043E\u0434\u043A\u043B\u044E\u0447\u0435\u043D\u0438\u0435 \u043A \u0411\u0414 \u0438 \u0441\u043E\u0437\u0434\u0430\u043D\u0438\u0435 \u0442\u0430\u0431\u043B\u0438\u0446 C#\\WarehouseApp\\WarehouseApp\\Interfaces\\CategoryRepository.cs",
+              "RelativeDocumentMoniker": "WarehouseApp\\Interfaces\\CategoryRepository.cs",
+              "ToolTip": "D:\\\u0420\u0430\u0431\u043E\u0442\u0430 \u0441 \u0444\u043E\u0440\u043C\u0430\u043C\u0438\\\u041F\u043E\u0434\u043A\u043B\u044E\u0447\u0435\u043D\u0438\u0435 \u043A \u0411\u0414 \u0438 \u0441\u043E\u0437\u0434\u0430\u043D\u0438\u0435 \u0442\u0430\u0431\u043B\u0438\u0446 C#\\WarehouseApp\\WarehouseApp\\Interfaces\\CategoryRepository.cs",
+              "RelativeToolTip": "WarehouseApp\\Interfaces\\CategoryRepository.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAowHMAAAA+AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-03T16:54:34.908Z",
+              "WhenOpened": "2026-03-01T15:21:44.188Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IWarehouseRepository.cs",
+              "DocumentMoniker": "D:\\\u0420\u0430\u0431\u043E\u0442\u0430 \u0441 \u0444\u043E\u0440\u043C\u0430\u043C\u0438\\\u041F\u043E\u0434\u043A\u043B\u044E\u0447\u0435\u043D\u0438\u0435 \u043A \u0411\u0414 \u0438 \u0441\u043E\u0437\u0434\u0430\u043D\u0438\u0435 \u0442\u0430\u0431\u043B\u0438\u0446 C#\\WarehouseApp\\WarehouseApp\\Interfaces\\IWarehouseRepository.cs",
+              "RelativeDocumentMoniker": "WarehouseApp\\Interfaces\\IWarehouseRepository.cs",
+              "ToolTip": "D:\\\u0420\u0430\u0431\u043E\u0442\u0430 \u0441 \u0444\u043E\u0440\u043C\u0430\u043C\u0438\\\u041F\u043E\u0434\u043A\u043B\u044E\u0447\u0435\u043D\u0438\u0435 \u043A \u0411\u0414 \u0438 \u0441\u043E\u0437\u0434\u0430\u043D\u0438\u0435 \u0442\u0430\u0431\u043B\u0438\u0446 C#\\WarehouseApp\\WarehouseApp\\Interfaces\\IWarehouseRepository.cs",
+              "RelativeToolTip": "WarehouseApp\\Interfaces\\IWarehouseRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T14:55:38.287Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IProductRepository.cs",
+              "DocumentMoniker": "D:\\\u0420\u0430\u0431\u043E\u0442\u0430 \u0441 \u0444\u043E\u0440\u043C\u0430\u043C\u0438\\\u041F\u043E\u0434\u043A\u043B\u044E\u0447\u0435\u043D\u0438\u0435 \u043A \u0411\u0414 \u0438 \u0441\u043E\u0437\u0434\u0430\u043D\u0438\u0435 \u0442\u0430\u0431\u043B\u0438\u0446 C#\\WarehouseApp\\WarehouseApp\\Interfaces\\IProductRepository.cs",
+              "RelativeDocumentMoniker": "WarehouseApp\\Interfaces\\IProductRepository.cs",
+              "ToolTip": "D:\\\u0420\u0430\u0431\u043E\u0442\u0430 \u0441 \u0444\u043E\u0440\u043C\u0430\u043C\u0438\\\u041F\u043E\u0434\u043A\u043B\u044E\u0447\u0435\u043D\u0438\u0435 \u043A \u0411\u0414 \u0438 \u0441\u043E\u0437\u0434\u0430\u043D\u0438\u0435 \u0442\u0430\u0431\u043B\u0438\u0446 C#\\WarehouseApp\\WarehouseApp\\Interfaces\\IProductRepository.cs",
+              "RelativeToolTip": "WarehouseApp\\Interfaces\\IProductRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T14:55:23.839Z"
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 9,
+              "Title": "ICategotyRepository.cs",
+              "DocumentMoniker": "D:\\\u0420\u0430\u0431\u043E\u0442\u0430 \u0441 \u0444\u043E\u0440\u043C\u0430\u043C\u0438\\\u041F\u043E\u0434\u043A\u043B\u044E\u0447\u0435\u043D\u0438\u0435 \u043A \u0411\u0414 \u0438 \u0441\u043E\u0437\u0434\u0430\u043D\u0438\u0435 \u0442\u0430\u0431\u043B\u0438\u0446 C#\\WarehouseApp\\WarehouseApp\\Interfaces\\ICategotyRepository.cs",
+              "RelativeDocumentMoniker": "WarehouseApp\\Interfaces\\ICategotyRepository.cs",
+              "ToolTip": "D:\\\u0420\u0430\u0431\u043E\u0442\u0430 \u0441 \u0444\u043E\u0440\u043C\u0430\u043C\u0438\\\u041F\u043E\u0434\u043A\u043B\u044E\u0447\u0435\u043D\u0438\u0435 \u043A \u0411\u0414 \u0438 \u0441\u043E\u0437\u0434\u0430\u043D\u0438\u0435 \u0442\u0430\u0431\u043B\u0438\u0446 C#\\WarehouseApp\\WarehouseApp\\Interfaces\\ICategotyRepository.cs",
+              "RelativeToolTip": "WarehouseApp\\Interfaces\\ICategotyRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T14:51:36.387Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
               "Title": "Category.cs",
               "DocumentMoniker": "D:\\\u0420\u0430\u0431\u043E\u0442\u0430 \u0441 \u0444\u043E\u0440\u043C\u0430\u043C\u0438\\\u041F\u043E\u0434\u043A\u043B\u044E\u0447\u0435\u043D\u0438\u0435 \u043A \u0411\u0414 \u0438 \u0441\u043E\u0437\u0434\u0430\u043D\u0438\u0435 \u0442\u0430\u0431\u043B\u0438\u0446 C#\\WarehouseApp\\WarehouseApp\\Models\\Category.cs",
               "RelativeDocumentMoniker": "WarehouseApp\\Models\\Category.cs",
@@ -215,12 +259,11 @@
               "RelativeToolTip": "WarehouseApp\\Models\\Category.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-01T14:34:47.236Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-01T14:34:47.236Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 13,
               "Title": "InventoryItem.cs",
               "DocumentMoniker": "D:\\\u0420\u0430\u0431\u043E\u0442\u0430 \u0441 \u0444\u043E\u0440\u043C\u0430\u043C\u0438\\\u041F\u043E\u0434\u043A\u043B\u044E\u0447\u0435\u043D\u0438\u0435 \u043A \u0411\u0414 \u0438 \u0441\u043E\u0437\u0434\u0430\u043D\u0438\u0435 \u0442\u0430\u0431\u043B\u0438\u0446 C#\\WarehouseApp\\WarehouseApp\\Models\\InventoryItem.cs",
               "RelativeDocumentMoniker": "WarehouseApp\\Models\\InventoryItem.cs",
@@ -228,12 +271,11 @@
               "RelativeToolTip": "WarehouseApp\\Models\\InventoryItem.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-01T15:31:40.269Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-01T15:31:40.269Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 14,
               "Title": "Product.cs",
               "DocumentMoniker": "D:\\\u0420\u0430\u0431\u043E\u0442\u0430 \u0441 \u0444\u043E\u0440\u043C\u0430\u043C\u0438\\\u041F\u043E\u0434\u043A\u043B\u044E\u0447\u0435\u043D\u0438\u0435 \u043A \u0411\u0414 \u0438 \u0441\u043E\u0437\u0434\u0430\u043D\u0438\u0435 \u0442\u0430\u0431\u043B\u0438\u0446 C#\\WarehouseApp\\WarehouseApp\\Models\\Product.cs",
               "RelativeDocumentMoniker": "WarehouseApp\\Models\\Product.cs",
@@ -241,12 +283,11 @@
               "RelativeToolTip": "WarehouseApp\\Models\\Product.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-01T14:36:44.191Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-01T14:36:44.191Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 15,
               "Title": "ProductPriceHistory.cs",
               "DocumentMoniker": "D:\\\u0420\u0430\u0431\u043E\u0442\u0430 \u0441 \u0444\u043E\u0440\u043C\u0430\u043C\u0438\\\u041F\u043E\u0434\u043A\u043B\u044E\u0447\u0435\u043D\u0438\u0435 \u043A \u0411\u0414 \u0438 \u0441\u043E\u0437\u0434\u0430\u043D\u0438\u0435 \u0442\u0430\u0431\u043B\u0438\u0446 C#\\WarehouseApp\\WarehouseApp\\Models\\ProductPriceHistory.cs",
               "RelativeDocumentMoniker": "WarehouseApp\\Models\\ProductPriceHistory.cs",
@@ -254,25 +295,23 @@
               "RelativeToolTip": "WarehouseApp\\Models\\ProductPriceHistory.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-03T16:58:54.03Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-03T16:58:54.03Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 16,
               "Title": "StockMovement.cs",
               "DocumentMoniker": "D:\\\u0420\u0430\u0431\u043E\u0442\u0430 \u0441 \u0444\u043E\u0440\u043C\u0430\u043C\u0438\\\u041F\u043E\u0434\u043A\u043B\u044E\u0447\u0435\u043D\u0438\u0435 \u043A \u0411\u0414 \u0438 \u0441\u043E\u0437\u0434\u0430\u043D\u0438\u0435 \u0442\u0430\u0431\u043B\u0438\u0446 C#\\WarehouseApp\\WarehouseApp\\Models\\StockMovement.cs",
               "RelativeDocumentMoniker": "WarehouseApp\\Models\\StockMovement.cs",
-              "ToolTip": "D:\\\u0420\u0430\u0431\u043E\u0442\u0430 \u0441 \u0444\u043E\u0440\u043C\u0430\u043C\u0438\\\u041F\u043E\u0434\u043A\u043B\u044E\u0447\u0435\u043D\u0438\u0435 \u043A \u0411\u0414 \u0438 \u0441\u043E\u0437\u0434\u0430\u043D\u0438\u0435 \u0442\u0430\u0431\u043B\u0438\u0446 C#\\WarehouseApp\\WarehouseApp\\Models\\StockMovement.cs*",
-              "RelativeToolTip": "WarehouseApp\\Models\\StockMovement.cs*",
+              "ToolTip": "D:\\\u0420\u0430\u0431\u043E\u0442\u0430 \u0441 \u0444\u043E\u0440\u043C\u0430\u043C\u0438\\\u041F\u043E\u0434\u043A\u043B\u044E\u0447\u0435\u043D\u0438\u0435 \u043A \u0411\u0414 \u0438 \u0441\u043E\u0437\u0434\u0430\u043D\u0438\u0435 \u0442\u0430\u0431\u043B\u0438\u0446 C#\\WarehouseApp\\WarehouseApp\\Models\\StockMovement.cs",
+              "RelativeToolTip": "WarehouseApp\\Models\\StockMovement.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAA4AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-01T14:38:09.122Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-01T14:38:09.122Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 17,
               "Title": "Warehouse.cs",
               "DocumentMoniker": "D:\\\u0420\u0430\u0431\u043E\u0442\u0430 \u0441 \u0444\u043E\u0440\u043C\u0430\u043C\u0438\\\u041F\u043E\u0434\u043A\u043B\u044E\u0447\u0435\u043D\u0438\u0435 \u043A \u0411\u0414 \u0438 \u0441\u043E\u0437\u0434\u0430\u043D\u0438\u0435 \u0442\u0430\u0431\u043B\u0438\u0446 C#\\WarehouseApp\\WarehouseApp\\Models\\Warehouse.cs",
               "RelativeDocumentMoniker": "WarehouseApp\\Models\\Warehouse.cs",
@@ -280,12 +319,11 @@
               "RelativeToolTip": "WarehouseApp\\Models\\Warehouse.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-01T14:37:16.718Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-01T14:37:16.718Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 18,
               "Title": "WarehouseStock.cs",
               "DocumentMoniker": "D:\\\u0420\u0430\u0431\u043E\u0442\u0430 \u0441 \u0444\u043E\u0440\u043C\u0430\u043C\u0438\\\u041F\u043E\u0434\u043A\u043B\u044E\u0447\u0435\u043D\u0438\u0435 \u043A \u0411\u0414 \u0438 \u0441\u043E\u0437\u0434\u0430\u043D\u0438\u0435 \u0442\u0430\u0431\u043B\u0438\u0446 C#\\WarehouseApp\\WarehouseApp\\Models\\WarehouseStock.cs",
               "RelativeDocumentMoniker": "WarehouseApp\\Models\\WarehouseStock.cs",
@@ -293,12 +331,11 @@
               "RelativeToolTip": "WarehouseApp\\Models\\WarehouseStock.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAASAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-01T14:37:44.975Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-01T14:37:44.975Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 16,
+              "DocumentIndex": 19,
               "Title": "DatabaseHelper.cs",
               "DocumentMoniker": "D:\\\u0420\u0430\u0431\u043E\u0442\u0430 \u0441 \u0444\u043E\u0440\u043C\u0430\u043C\u0438\\\u041F\u043E\u0434\u043A\u043B\u044E\u0447\u0435\u043D\u0438\u0435 \u043A \u0411\u0414 \u0438 \u0441\u043E\u0437\u0434\u0430\u043D\u0438\u0435 \u0442\u0430\u0431\u043B\u0438\u0446 C#\\WarehouseApp\\WarehouseApp\\DatabaseHelper.cs",
               "RelativeDocumentMoniker": "WarehouseApp\\DatabaseHelper.cs",
@@ -306,25 +343,11 @@
               "RelativeToolTip": "WarehouseApp\\DatabaseHelper.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-01T14:58:04.959Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-01T14:58:04.959Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
-              "Title": "Program.cs",
-              "DocumentMoniker": "D:\\\u0420\u0430\u0431\u043E\u0442\u0430 \u0441 \u0444\u043E\u0440\u043C\u0430\u043C\u0438\\\u041F\u043E\u0434\u043A\u043B\u044E\u0447\u0435\u043D\u0438\u0435 \u043A \u0411\u0414 \u0438 \u0441\u043E\u0437\u0434\u0430\u043D\u0438\u0435 \u0442\u0430\u0431\u043B\u0438\u0446 C#\\WarehouseApp\\WarehouseApp\\Program.cs",
-              "RelativeDocumentMoniker": "WarehouseApp\\Program.cs",
-              "ToolTip": "D:\\\u0420\u0430\u0431\u043E\u0442\u0430 \u0441 \u0444\u043E\u0440\u043C\u0430\u043C\u0438\\\u041F\u043E\u0434\u043A\u043B\u044E\u0447\u0435\u043D\u0438\u0435 \u043A \u0411\u0414 \u0438 \u0441\u043E\u0437\u0434\u0430\u043D\u0438\u0435 \u0442\u0430\u0431\u043B\u0438\u0446 C#\\WarehouseApp\\WarehouseApp\\Program.cs*",
-              "RelativeToolTip": "WarehouseApp\\Program.cs*",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-01T14:28:35.968Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 18,
+              "DocumentIndex": 20,
               "Title": "ProductRepository.cs",
               "DocumentMoniker": "D:\\\u0420\u0430\u0431\u043E\u0442\u0430 \u0441 \u0444\u043E\u0440\u043C\u0430\u043C\u0438\\\u041F\u043E\u0434\u043A\u043B\u044E\u0447\u0435\u043D\u0438\u0435 \u043A \u0411\u0414 \u0438 \u0441\u043E\u0437\u0434\u0430\u043D\u0438\u0435 \u0442\u0430\u0431\u043B\u0438\u0446 C#\\WarehouseApp\\WarehouseApp\\ProductRepository.cs",
               "RelativeDocumentMoniker": "WarehouseApp\\ProductRepository.cs",
@@ -332,8 +355,7 @@
               "RelativeToolTip": "WarehouseApp\\ProductRepository.cs",
               "ViewState": "AgIAAKUAAAAAAAAAAAAkwMMAAAA4AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-01T15:32:44.315Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-01T15:32:44.315Z"
             }
           ]
         }

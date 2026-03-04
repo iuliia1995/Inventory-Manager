@@ -1,12 +1,10 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
+﻿using System.Collections.Generic;
+using WarehouseApp.Models;
 
 namespace WarehouseApp.Interfaces
 {
-    internal class IProductPriceHistoryRepository
+    public interface IProductPriceHistoryRepository
     {
+        List<ProductPriceHistory> GetHistoryByProduct(int productId);
     }
 }

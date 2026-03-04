@@ -91,7 +91,9 @@
   <ItemGroup>
     <Compile Include="DatabaseHelper.cs" />
     <Compile Include="Interfaces\CategoryRepository.cs" />
+    <Compile Include="Interfaces\DatabaseMaintenanceRepository.cs" />
     <Compile Include="Interfaces\ICategotyRepository.cs" />
+    <Compile Include="Interfaces\IDatabaseMaintenanceRepository.cs" />
     <Compile Include="Interfaces\IProductPriceHistoryRepository.cs" />
     <Compile Include="Interfaces\IProductRepository.cs" />
     <Compile Include="Interfaces\IStockMovementRepository.cs" />
